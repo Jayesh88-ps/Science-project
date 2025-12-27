@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <title>AI Namuna Tutor - Quiz Generator</title>
+  <link rel="stylesheet" href="css/theme.css?v=2" />
+</head>
+<body>
+
+<div class="container">
+  <!-- HEADER -->
+  <header>
+    <h1>AI Generated Quiz</h1>
+  </header>
+
+  <!-- INPUT CARD -->
+  <div class="card show">
+    <input type="text" id="topic" placeholder="Enter topic (e.g., Photosynthesis)" />
+    <button onclick="generateQuiz()">Generate Quiz</button>
+  </div>
+
+  <!-- QUIZ CARDS -->
+  <div id="quiz"></div>
+
+  <!-- SUBMIT BUTTON -->
+  <button id="submitBtn" onclick="submitQuiz()" style="display: none;">Submit Quiz</button>
+
+  <a href="index.html" class="quiz-link">← Back to Tutor</a>
+</div>
+
+<script src="js/quiz.js?v=3"></script>
+</body>
+</html>
